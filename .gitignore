@@ -1,0 +1,89 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+myenv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Project specific
+# Generated outputs
+*.pdf
+*.docx
+*.txt
+*.csv
+*.xlsx
+
+# Dataset directories (these contain large files)
+gemini_dataset/
+sony_dataset/
+Inputs/
+ref_pdf_files/
+main_pdf_files/
+output/
+
+# Generated directories
+csv/
+Table_to_text/tables/
+Table_to_text/tables_data/
+Flowchart_to_text/all_images/
+
+# NLTK data
+nltk_data/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pytest
+.pytest_cache/
+.coverage
+
+# Streamlit
+.streamlit/
